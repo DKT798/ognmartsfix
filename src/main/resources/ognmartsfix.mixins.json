@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "com.tl.ognmartsfix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "OgnmartsGeoJsonMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "minVersion": "0.8"
+}
